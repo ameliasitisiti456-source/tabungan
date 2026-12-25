@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tabungan Mahasiswa 🐾</title>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@500;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-blue: #e6f4ff;
+      --card-bg: #ffffff;
+      --primary: #4da6ff;
+      --primary-dark: #2584e8;
+      --soft-blue: #d0ebff;
+      --text-main: #2c4a6b;
+      --text-muted: #6b88a8;
+      --green: #38b2ac;
+      --red: #f56565;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Nunito', sans-serif;
+    }
+
+    body {
+      background: linear-gradient(135deg, #e0f2fe 0%, #bae6fd 100%);
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      padding: 20px;
+      color: var(--text-main);
+    }
+
+    .container {
+      width: 100%;
+      max-width: 460px;
+      background: var(--card-bg);
+      border-radius: 28px;
+      padding: 24px;
+      box-shadow: 0 15px 35px rgba(37, 132, 232, 0.15);
+      border: 3px solid #f0f9ff;
+    }
+
+    header {
+      text-align: center;
+      margin-bottom: 18px;
+    }
+
+    header h1 {
+      font-size: 1.5rem;
+      font-weight: 800;
+      color: var(--primary-dark);
+    }
+
+    /* Mascot Section */
+    .mascot-box {
+      background: #f0f9ff;
+      border-radius: 20px;
+      padding: 16px;
+      text-align: center;
+      margin-bottom: 18px;
+      border
